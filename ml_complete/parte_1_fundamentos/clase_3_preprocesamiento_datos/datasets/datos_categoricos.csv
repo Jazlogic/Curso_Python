@@ -1,0 +1,42 @@
+id,producto,categoria,subcategoria,marca,color,tamaño,rating,precio,disponible,envio_gratis,metodo_pago,region,estado_orden
+1,Laptop Gaming,Electrónica,Computadoras,ASUS,Negro,15.6",4.5,1299.99,true,true,Tarjeta Crédito,Norte,Entregado
+2,Smartphone,Electrónica,Móviles,Samsung,Azul,6.1",4.3,899.99,true,false,PayPal,Sur,En Proceso
+3,Tablet,Electrónica,Tablets,Apple,Blanco,10.9",4.7,799.99,true,true,Tarjeta Débito,Este,Entregado
+4,Auriculares,Electrónica,Audio,Sony,Negro,Único,4.2,199.99,false,false,Transferencia,Oeste,Pendiente
+5,Monitor,Electrónica,Monitores,LG,Gris,27",4.4,349.99,true,true,Tarjeta Crédito,Norte,Entregado
+6,Cámara,Electrónica,Fotografía,Canon,Negro,Único,4.6,599.99,true,false,PayPal,Sur,En Proceso
+7,Teclado,Electrónica,Periféricos,Logitech,Blanco,Estándar,4.1,89.99,true,true,Tarjeta Débito,Este,Entregado
+8,Mouse,Electrónica,Periféricos,Razer,Verde,Mediano,4.3,79.99,true,false,Transferencia,Oeste,Pendiente
+9,Impresora,Electrónica,Impresoras,HP,Negro,Compacta,4.0,299.99,false,true,Tarjeta Crédito,Norte,Entregado
+10,Altavoces,Electrónica,Audio,Bose,Plateado,Grande,4.5,399.99,true,false,PayPal,Sur,En Proceso
+11,Webcam,Electrónica,Video,Logitech,Negro,Pequeña,4.2,129.99,true,true,Tarjeta Débito,Este,Entregado
+12,Router,Electrónica,Red,TP-Link,Blanco,Estándar,4.1,89.99,true,false,Transferencia,Oeste,Pendiente
+13,SSD,Electrónica,Almacenamiento,Samsung,Azul,500GB,4.4,149.99,true,true,Tarjeta Crédito,Norte,Entregado
+14,RAM,Electrónica,Memoria,Corsair,Negro,16GB,4.3,129.99,true,false,PayPal,Sur,En Proceso
+15,GPU,Electrónica,Tarjetas Gráficas,NVIDIA,Negro,RTX 3070,4.7,699.99,false,true,Tarjeta Débito,Este,Entregado
+16,CPU,Electrónica,Procesadores,Intel,Gris,i7-10700K,4.6,399.99,true,false,Transferencia,Oeste,Pendiente
+17,Placa Base,Electrónica,Placas Base,MSI,Negro,ATX,4.2,199.99,true,true,Tarjeta Crédito,Norte,Entregado
+18,Fuente Poder,Electrónica,Componentes,EVGA,Negro,750W,4.1,129.99,true,false,PayPal,Sur,En Proceso
+19,Gabinete,Electrónica,Componentes,NZXT,Blanco,ATX Mid,4.3,149.99,true,true,Tarjeta Débito,Este,Entregado
+20,Disco Duro,Electrónica,Almacenamiento,Seagate,Negro,2TB,4.0,89.99,false,false,Transferencia,Oeste,Pendiente
+21,Microfono,Electrónica,Audio,Blue,Negro,USB,4.4,199.99,true,true,Tarjeta Crédito,Norte,Entregado
+22,Stream Deck,Electrónica,Streaming,Elgato,Negro,15 Teclas,4.5,299.99,true,false,PayPal,Sur,En Proceso
+23,Capturadora,Electrónica,Video,AVerMedia,Negro,USB 3.0,4.2,179.99,true,true,Tarjeta Débito,Este,Entregado
+24,Luces LED,Electrónica,Iluminación,Philips,RGB,Kit 3,4.1,89.99,true,false,Transferencia,Oeste,Pendiente
+25,Controlador,Electrónica,Gaming,Xbox,Negro,Inalámbrico,4.3,69.99,true,true,Tarjeta Crédito,Norte,Entregado
+26,Joystick,Electrónica,Gaming,Thrustmaster,Negro,Profesional,4.4,199.99,true,false,PayPal,Sur,En Proceso
+27,Volante,Electrónica,Gaming,Logitech,Negro,G29,4.6,299.99,true,true,Tarjeta Débito,Este,Entregado
+28,VR Headset,Electrónica,Realidad Virtual,Oculus,Negro,Quest 2,4.7,399.99,false,false,Transferencia,Oeste,Pendiente
+29,Drone,Electrónica,Drones,DJI,Blanco,Mini 2,4.5,449.99,true,true,Tarjeta Crédito,Norte,Entregado
+30,Smart Watch,Electrónica,Wearables,Apple,Plateado,Series 7,4.6,399.99,true,false,PayPal,Sur,En Proceso
+31,Smart TV,Electrónica,Televisores,Samsung,Negro,55",4.4,799.99,true,true,Tarjeta Débito,Este,Entregado
+32,Soundbar,Electrónica,Audio,Samsung,Negro,2.1,4.3,299.99,true,false,Transferencia,Oeste,Pendiente
+33,Blu-ray,Electrónica,Reproductores,Sony,Negro,4K,4.1,199.99,true,true,Tarjeta Crédito,Norte,Entregado
+34,Consola,Electrónica,Gaming,PlayStation,Negro,PS5,4.8,499.99,false,false,PayPal,Sur,En Proceso
+35,Gamepad,Electrónica,Gaming,Nintendo,Azul,Switch Pro,4.2,69.99,true,true,Tarjeta Débito,Este,Entregado
+36,Memoria SD,Electrónica,Almacenamiento,SanDisk,Negro,128GB,4.0,29.99,true,false,Transferencia,Oeste,Pendiente
+37,Cable HDMI,Electrónica,Cables,Amazon Basics,Negro,2m,4.1,9.99,true,true,Tarjeta Crédito,Norte,Entregado
+38,Adaptador,Electrónica,Adaptadores,Anker,Negro,USB-C,4.2,19.99,true,false,PayPal,Sur,En Proceso
+39,Cargador,Electrónica,Cargadores,Apple,Blanco,20W,4.3,19.99,true,true,Tarjeta Débito,Este,Entregado
+40,Protector Pantalla,Electrónica,Accesorios,Spigen,Transparente,6.1",4.1,14.99,true,false,Transferencia,Oeste,Pendiente
+

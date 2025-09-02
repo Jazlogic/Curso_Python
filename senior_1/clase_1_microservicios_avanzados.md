@@ -1069,3 +1069,6 @@ En la siguiente clase exploraremos Sistemas Distribuidos y Escalabilidad.
 **Navegación:**
 - [← Volver al README del Módulo 7](README.md)
 - [Clase 2: Sistemas Distribuidos y Escalabilidad →](clase_2_sistemas_distribuidos.md)
+
+
+
